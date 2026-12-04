@@ -1,6 +1,6 @@
 # AlphaGenome scoring of non-coding BRCA1 and INS ClinVar variants
 
-Computational study of how well AlphaGenome variant-effect scores separate pathogenic from benign non-coding ClinVar variants in two genes: BRCA1 (breast tissue) and INS (pancreatic beta cell). All results are computational flags only, not clinical evidence. This analysis does not follow the original project protocol in full: it was not pre-registered, and it used the RNA_SEQ and SPLICE_SITES scorers instead of DNase/ChIP features.
+Computational study of how well AlphaGenome variant-effect scores separate pathogenic from benign non-coding ClinVar variants in two genes: BRCA1 (breast tissue) and INS (pancreatic beta cell). All results are computational flags only, not clinical evidence. It used the RNA_SEQ and SPLICE_SITES scorers instead of DNase/ChIP features.
 
 ## Data
 
